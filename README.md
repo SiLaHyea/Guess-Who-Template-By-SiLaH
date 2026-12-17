@@ -1,6 +1,8 @@
 # Guess Who Template By SiLaH
 Latest build: https://github.com/SiLaHyea/Guess-Who-Template-By-SiLaH/releases/tag/v1.0
 
+Itch.io page: https://silah-yea.itch.io/guess-who-template
+
 This is a guess who template where you can add your own characters/categories.
 Here is how to play:
  Guess who is a board game (i think) where you try to guess your friend's character by asking questions, and same for them. You should spend your turn eaither for asking a question about character (ex: does it have visible ears?) or make a guess about what is the character. You can close elimineted cards on your screen by clicking/hold-dragging. And you can also take notes on notepad (the arrow at the bottom of the screen.)  First person that guesses the oppenents character wins. You can pretty much add your own rules and stuff like only 3 guessing allowed each person., fully up to you.
