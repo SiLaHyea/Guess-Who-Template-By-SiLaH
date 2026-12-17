@@ -1,0 +1,13 @@
+txt = "random"
+randomopen = false
+mainx = x
+targetx = x
+mainy = y
+plusy = 0
+targetplusy = 0
+spd = 0.2
+ylimit = 580
+scrollspeed = 20
+scrollcomebackspeed = 0.2
+targetyrangemin = ylimit - mainy - (array_length(global.allcategories))*160
+image_blend = c_green

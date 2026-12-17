@@ -1,0 +1,9 @@
+card = 0
+randomopen = false
+mainx = x
+targetx = x
+spd = 0.2
+nonclickalpha = 0.2
+nonclickalphamain = 0.2
+clickalpha = 0.8
+clickalphamain = 0.8

@@ -1,0 +1,11 @@
+card = 0
+width = global.cardwidth
+size = global.cardsize
+spacex = global.cardspacex
+spacey = global.cardspacey
+starty = global.cardstarty
+spaceychoose = global.cardspaceychoose
+randomopen = false
+mainx = x
+targetx = x
+spd = 0.2

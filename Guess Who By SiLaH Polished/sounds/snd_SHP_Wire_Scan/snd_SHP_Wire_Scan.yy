@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_SHP_Wire_Scan",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.0076417234,
+  "exportDir":"",
+  "name":"snd_SHP_Wire_Scan",
+  "parent":{
+    "name":"audios",
+    "path":"folders/audios.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_SHP_Wire_Scan.mp3",
+  "volume":1.0,
+}
