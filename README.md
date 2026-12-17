@@ -1,4 +1,5 @@
 # Guess Who Template By SiLaH
+Latest build: https://github.com/SiLaHyea/Guess-Who-Template-By-SiLaH/releases/tag/v1.0
 
 This is a guess who template where you can add your own characters/categories.
 Here is how to play:
